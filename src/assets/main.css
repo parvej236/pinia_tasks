@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&family=VT323&display=swap');
+
+body {
+  background: #ffffff;
+  color: #444;
+  margin: 0;
+}
+
+body * {
+  font-family: "Poppins";
+}
+
+/* header */
+header {
+  text-align: center;
+  background: #e7e7e7;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header img {
+  max-width: 60px;
+  transform: rotate(-20deg);
+}
+header h1 {
+  font-size: 2em;
+  padding-top: 25px;
+  margin-left: 15px;
+  color: #777;
+  transform: rotate(2deg);
+}
+
+.task-lsit {
+  max-width: 640px;
+  margin: 20px auto;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #e7e7e7;
+    box-shadow: 2px 4px 6px rgba(0,0,0,0.1);
+}
+
+.task .icons {
+    display: flex;
+    gap: 10px;
+}
+
+.task .icons .material-icons {
+    cursor: pointer;
+    color: #42b983;
+}
+
+.task .icons .material-icons:hover {
+    color: #369870;
+}
+
+.task .icons i.active {
+    color: red;
+}
