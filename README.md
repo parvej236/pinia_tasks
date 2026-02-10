@@ -22,7 +22,16 @@ json-server -w /data/db.json
 
 ![Project Screenshot](src/assets/project_sc.png)
 
-# Pinia
+## What I Learned from This Repository
+
+From this project, I gained practical experience using **Pinia** for state management in a Vue.js application. I learned how to create and structure Pinia stores, manage global state, and share data across multiple components efficiently.
+
+I implemented core store concepts such as **state**, **actions**, and **getters (computed values)** while handling real-world features like adding, deleting, and favoriting tasks. This project also helped me understand how to **reset store state**, keep the UI reactive, and synchronize frontend state with a backend using **JSON Server**.
+
+Overall, this repository strengthened my understanding of **scalable state management**, clean project structure, and best practices for using Pinia with **Vue 3 and the Composition API**.
+
+
+# What is Pinia?
 
 **Pinia** is the official state management library for **Vue.js**.  
 It is used to manage and share application state between multiple components in a simple and efficient way.
